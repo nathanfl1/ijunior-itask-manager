@@ -12,20 +12,21 @@
         <img src="assets/ijunior-logo.webp" alt="Logo iJunior">
         <h1>iTask Manager</h1>
      </section>
-    <div class="container">
+    <section class="container">
         <h2>Adicionar tarefas</h2>
-        <input type="text" id="membroInput" placeholder="Digite o nome do membro...">
+        <h3>Nome</h3>
+        <input type="text" id="tarefaInput" placeholder="Digite o nome da tarefa...">
+        <h3>Descrição (opcional)</h3>
+        <input type="text" id="descricaoInput" placeholder="Digite a descrição da tarefa...">
         <button id="addBtn">Adicionar</button>
 
-        <ul id="lista">
-            </ul>
-    </div>
+        <p id="erro-nome-vazio" hidden> O campo "Nome" não pode estar vazio!</p>
+    </section>
     
-    <section class="listaTarefas">
+    <section id="listaTarefas">
 
         <h2>Suas tarefas</h2>
-        <ul>
-            <li>teste  <input type="checkbox" id="concluido"> <label for="aceite">Marcar como concluída.</label> </li>
+        <ul id="addTarefas">
 
         </ul>
     </section>

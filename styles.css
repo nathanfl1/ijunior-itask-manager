@@ -19,9 +19,15 @@ h1 {
     font-size: 2.8rem;
     margin: 0;
 }
-
+h3 {
+    color: #4f46e5;
+    margin-bottom: 5px;
+}
+#tarefaInput, #descricaoInput {
+    margin-bottom: 10px;
+}
 .container,
-.listaTarefas {
+#listaTarefas {
     width: 100%;
     max-width: 600px;
     background: white;
@@ -106,7 +112,7 @@ label {
 }
 
 .titulo img {
-    width: 100px;   /* ajuste como preferir */
+    width: 100px;
     height: auto;
 }
 
@@ -114,4 +120,19 @@ label {
     color: white;
     margin: 0;
     font-size: 2.8rem;
+}
+checkbox {
+    margin-bottom: 5px;
+}
+.concluida {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+.visivel {
+    display: block;
+}
+#erro-nome-vazio {
+    color: red;
+    text-align: center;
 }
